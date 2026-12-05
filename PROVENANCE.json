@@ -2,17 +2,17 @@
   "schema": "dlm-desktop-public-stable-v13",
   "product": "DLM Desktop",
   "publisher": "Ertelun",
-  "version": "1.3.23",
-  "revision": "r234",
+  "version": "1.3.24",
+  "revision": "r235",
   "stage": "Stable",
-  "releaseTag": "v1.3.23",
+  "releaseTag": "v1.3.24",
   "canonicalRepository": "Ertelun/dlm-desktop",
-  "releaseUrl": "https://github.com/Ertelun/dlm-desktop/releases/tag/v1.3.23",
+  "releaseUrl": "https://github.com/Ertelun/dlm-desktop/releases/tag/v1.3.24",
   "platform": "win-x64",
   "package": {
-    "file": "DLM-Desktop-v1.3.23-r234-win-x64.zip",
-    "sha256": "2f15119df151dbf9a84eb941da26ec738db5277887755c4c68401cddd1d8ca95",
-    "size": 141358432,
+    "file": "DLM-Desktop-v1.3.24-r235-win-x64.zip",
+    "sha256": "5bd00fce7e587308960f4c688b7bdaa7172af970ae9bce5f767b0dcf507d48b9",
+    "size": 141359194,
     "sdk": "10.0.402",
     "mainBundledRuntime": "10.0.14",
     "bundledRuntime": "Main application 10.0.14; retained r218 Downloader Host 10.0.12",
@@ -23,40 +23,40 @@
       "app/"
     ],
     "embeddedBrowser": "restored-with-reviewed-stable-runtime-gate",
-    "minimumExternalWebView2Runtime": "158.0.4370.33"
+    "minimumExternalWebView2Runtime": "158.0.4370.61"
   },
   "source": {
-    "commit": "a2cfaf12be70505cae3df13e50b3d4dd420b602f",
-    "baseCommit": "6aa8ed01ae02f6e07b9916ad152115f3f149f991",
-    "localTag": "desktop-v1.3.23-r234",
-    "file": "DLM-Desktop-v1.3.23-r234-SOURCE.zip",
-    "sha256": "31851f31b3803bb784236ae3e3e2a37299357559192791fb1613f53b0a86af58",
-    "verifiedFiles": 4402,
+    "commit": "c8918ec3d1f3a7f8bf6be08fcb9679344ae10998",
+    "baseCommit": "a2cfaf12be70505cae3df13e50b3d4dd420b602f",
+    "localTag": "desktop-v1.3.24-r235",
+    "file": "DLM-Desktop-v1.3.24-r235-SOURCE.zip",
+    "sha256": "47c17d20a22c6f1ccc7ac977458c3a2da88ec5b88768f1ec6a73fc91b0edc280",
+    "verifiedFiles": 4403,
     "publication": "LOCAL ONLY"
   },
-  "verificationFile": "DLM-Desktop-v1.3.23-r234-VERIFICATION.json",
-  "scope": "Require reviewed stable WebView2 158.0.4370.33 for embedded browsing and cache operations; retain bundled dependencies and other features.",
+  "verificationFile": "DLM-Desktop-v1.3.24-r235-VERIFICATION.json",
+  "scope": "Require reviewed stable WebView2 158.0.4370.61 for embedded browsing and cache operations; retain bundled dependencies and other features.",
   "previousRelease": {
-    "tag": "v1.3.22",
-    "revision": "r233",
+    "tag": "v1.3.23",
+    "revision": "r234",
     "retained": true,
     "rollbackLimit": "Earlier versions allow older browser engines. Use the current release and reviewed official Runtime for embedded browsing."
   },
   "security": {
     "cves": [
-      "CVE-2026-130971",
-      "CVE-2026-130994",
-      "CVE-2026-131031",
-      "CVE-2026-131061"
+      "CVE-2026-141885",
+      "CVE-2026-141809",
+      "CVE-2026-141711",
+      "CVE-2026-141903"
     ],
-    "severity": "NVD CVSS 9.6; Microsoft Windows x64 Stable fix mapping",
-    "mitigation": "Reject external Stable Runtime versions below 158.0.4370.33 at discovery and on actual environment before controller creation. Library and Manual Intake remain available.",
+    "severity": "Upstream Critical; Microsoft Windows x64 Stable .61 fix mapping and same-update WebView2 distribution",
+    "mitigation": "Reject external Stable Runtime versions below 158.0.4370.61 at discovery and on actual environment before controller creation. Library and Manual Intake remain available.",
     "sources": [
       "https://edgeupdates.microsoft.com/api/products?view=enterprise",
       "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnotes-security",
       "https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution",
       "https://developer.microsoft.com/en-us/microsoft-edge/webview2/"
     ],
-    "remainingReview": "Five other unmapped Chromium candidates and standalone PDFium 130976 are unconfirmed; this update does not claim their resolution."
+    "remainingReview": "Other unmapped Chromium candidates and standalone PDFium 130976/141843 applicability are unconfirmed; this update does not claim their resolution."
   }
 }
