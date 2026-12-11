@@ -1,0 +1,197 @@
+{
+  "status": "PASS",
+  "version": "1.3.25",
+  "revision": "r236",
+  "sourceCommit": "75a021b07b093df964aeff24305e6bfbf0158f52",
+  "tests": [
+    {
+      "project": "DlmDesktop.AutomaticSafeSnapshotContractTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.BrowserDownloadContractTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.BrowserRuntimeSecurityTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.CompactListRuntimeTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.DownloadProgressRuntimeTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.ImportPromotionContractTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.LibraryRelocationContractTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.LocalizationContractTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.LocalizationRuntimeTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.LocalProvenanceContractTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.ManualIntakeContractTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.MembershipPostWorkContractTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.NavigationRuntimeTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.SecurityBoundaryContractTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.SmokeTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.SocialImageRuntimeTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.UserStateBackupContractTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.ViewerDeletionRuntimeTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.WatchFolderContractTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDesktop.ZipEncodingContractTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDownloader.HostContractTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDownloader.NetworkSafetyContractTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDownloader.ProviderCapabilityContractTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    },
+    {
+      "project": "DlmDownloader.StagingContractTests",
+      "lockedRestore": "PASS",
+      "isolatedRuntime": "PASS"
+    }
+  ],
+  "strictTestProjects": 24,
+  "browserAdmissionChecks": {
+    "source": 109,
+    "package": 109,
+    "zip": 109
+  },
+  "httpDecompressionChecks": {
+    "source": 93,
+    "package": 93,
+    "zip": 93
+  },
+  "liveOfficialWebView2Checks": {
+    "source": 21,
+    "package": 21,
+    "zip": 21
+  },
+  "actualEngineVersion": "159.0.4402.55",
+  "runtimeIdentity": {
+    "sha256": "969609756af706eaccb6bb3d034ead3f35de709e7443c03cdff4db9c3ef754a2",
+    "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+    "signature": "Valid",
+    "version": "159.0.4402.55"
+  },
+  "minimumStableWebView2": "159.0.4402.55",
+  "localSecurityOverrideShipped": false,
+  "package": {
+    "fileCount": 587,
+    "zipMatchesStaging": true,
+    "embeddedProductSourceRecords": 0
+  },
+  "exactPackageRegressionRunners": [
+    "DlmDesktop.ViewerDeletionRuntimeTests",
+    "DlmDesktop.BrowserRuntimeSecurityTests",
+    "DlmDesktop.NavigationRuntimeTests",
+    "DlmDesktop.DownloadProgressRuntimeTests",
+    "DlmDesktop.ZipEncodingContractTests",
+    "DlmDesktop.LocalizationRuntimeTests",
+    "DlmDesktop.BrowserDownloadContractTests",
+    "DlmDesktop.SocialImageRuntimeTests",
+    "DlmDesktop.SecurityBoundaryContractTests"
+  ],
+  "exactZipRegressionRunners": [
+    "DlmDesktop.ViewerDeletionRuntimeTests",
+    "DlmDesktop.BrowserRuntimeSecurityTests",
+    "DlmDesktop.NavigationRuntimeTests",
+    "DlmDesktop.DownloadProgressRuntimeTests",
+    "DlmDesktop.ZipEncodingContractTests",
+    "DlmDesktop.LocalizationRuntimeTests",
+    "DlmDesktop.BrowserDownloadContractTests",
+    "DlmDesktop.SocialImageRuntimeTests",
+    "DlmDesktop.SecurityBoundaryContractTests"
+  ],
+  "packagedSelfTest": "PASS",
+  "packagedSmokeWindow": "PASS",
+  "hostSelfTest": "PASS",
+  "zipSelfTest": "PASS",
+  "zipSmokeWindow": "PASS",
+  "nativeParserProbes": 39,
+  "sourceAndDebugFilesInZip": 0,
+  "embeddedProductSourceRecords": 0,
+  "checkedPEFiles": 4,
+  "changedProductFiles": [
+    "DlmDesktop.Core.dll",
+    "DoujinLibraryManagerDesktop.deps.json",
+    "DoujinLibraryManagerDesktop.dll"
+  ],
+  "frameworkNativeHostDependenciesByteIdenticalTo": "1.3.24/r235",
+  "retainedDependencyFiles": 531,
+  "limitations": "Isolated synthetic data only. No real provider account or user library modified. Benign navigation and product boundary regressions, not exploit reproduction. Unmapped Chromium candidates and standalone PDFium applicability remain under review."
+}
