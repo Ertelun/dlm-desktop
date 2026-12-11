@@ -1,17 +1,17 @@
 # DLM Desktop — Doujin Library Manager Desktop
 
-**1.3.24/r235：埋込みブラウザーのセキュリティ更新。**
+**1.3.25/r236：埋込みブラウザーのセキュリティ更新。**
 
-**1.3.24/r235 updates embedded browser security.**
+**1.3.25/r236 updates embedded browser security.**
 
 
 **増えた同人・デジタル作品を、PC上でまとめて整理・閲覧するローカルライブラリ。**
 
 DLM Desktop is a local Windows library by Ertelun for organizing, finding and viewing digital works you keep on your PC.
 
-**1.3.24（r235）正式版 / Stable release · 日本語 / English · Windows x64 · ZIP · free · unsigned**
+**1.3.25（r236）正式版 / Stable release · 日本語 / English · Windows x64 · ZIP · free · unsigned**
 
-[Windows x64 ZIPをダウンロード / Download Windows x64 ZIP](https://github.com/Ertelun/dlm-desktop/releases/download/v1.3.24/DLM-Desktop-v1.3.24-r235-win-x64.zip) · [正式リリース / Stable release](https://github.com/Ertelun/dlm-desktop/releases/tag/v1.3.24) · [更新内容 / Release notes](RELEASE_NOTES-r235-JA-EN.md)
+[Windows x64 ZIPをダウンロード / Download Windows x64 ZIP](https://github.com/Ertelun/dlm-desktop/releases/download/v1.3.25/DLM-Desktop-v1.3.25-r236-win-x64.zip) · [正式リリース / Stable release](https://github.com/Ertelun/dlm-desktop/releases/tag/v1.3.25) · [更新内容 / Release notes](RELEASE_NOTES-r236-JA-EN.md)
 
 **[マニュアル / User manual](MANUAL.md)** · [日本語](manual/ja.md) · [English](manual/en.md)
 
@@ -19,9 +19,9 @@ DLM Desktop is a local Windows library by Ertelun for organizing, finding and vi
 
 [開発支援のご案内 / Sponsorship information](SUPPORT.md) · **月額支援の申し込み・決済は未開始 / Monthly sponsorship signups and payments have not started**
 
-**埋込みブラウザーとWebView2を使うキャッシュ操作には、公式の安定版 WebView2 Runtime 158.0.4370.61 以降が必要です。DLMと公式Runtimeを更新し、DLMを再起動してください。**
+**埋込みブラウザーとWebView2を使うキャッシュ操作には、公式の安定版 WebView2 Runtime 159.0.4402.55 以降が必要です。DLMと公式Runtimeを更新し、DLMを再起動してください。**
 
-**The embedded browser and WebView2-backed cache controls require official stable WebView2 Runtime 158.0.4370.61 or later. Update DLM and the official Runtime, then restart DLM.**
+**The embedded browser and WebView2-backed cache controls require official stable WebView2 Runtime 159.0.4402.55 or later. Update DLM and the official Runtime, then restart DLM.**
 
 ## 起動方法 / Getting started
 
@@ -39,9 +39,9 @@ README.txt
 app/
 ```
 
-.NETランタイムを同梱しています。ブラウザーには安定版WebView2 Runtime158.0.4370.61以降が必要です。詳細資料とライセンスはapp/docsにあります。既存のライブラリとユーザー設定を利用できます。
+.NETランタイムを同梱しています。ブラウザーには安定版WebView2 Runtime159.0.4402.55以降が必要です。詳細資料とライセンスはapp/docsにあります。既存のライブラリとユーザー設定を利用できます。
 
-.NET is bundled. Browser workflows require stable WebView2 Runtime158.0.4370.61 or later. Documentation and licenses are in app/docs. Existing libraries and user settings remain usable.
+.NET is bundled. Browser workflows require stable WebView2 Runtime159.0.4402.55 or later. Documentation and licenses are in app/docs. Existing libraries and user settings remain usable.
 
 ## 言語 / Language
 
@@ -85,9 +85,9 @@ During deletion, progress and elapsed time are shown. Esc returns to the library
 
 ## ブラウザー復旧と必要な更新 / Browser recovery and required update
 
-埋込みブラウザーとWebView2を使うキャッシュ操作には、公式の安定版 WebView2 Runtime 158.0.4370.61 以降が必要です。DLMと公式Runtimeを更新し、DLMを再起動してください。 / The embedded browser and WebView2-backed cache controls require official stable WebView2 Runtime 158.0.4370.61 or later. Update DLM and the official Runtime, then restart DLM.
+埋込みブラウザーとWebView2を使うキャッシュ操作には、公式の安定版 WebView2 Runtime 159.0.4402.55 以降が必要です。DLMと公式Runtimeを更新し、DLMを再起動してください。 / The embedded browser and WebView2-backed cache controls require official stable WebView2 Runtime 159.0.4402.55 or later. Update DLM and the official Runtime, then restart DLM.
 
-[今回のリリースノート / Release notes](RELEASE_NOTES-r235-JA-EN.md) · [Security Policy](SECURITY.md)
+[今回のリリースノート / Release notes](RELEASE_NOTES-r236-JA-EN.md) · [Security Policy](SECURITY.md)
 
 ## 1.3.5から引き継ぐ修正 / Fixes retained from 1.3.5
 
@@ -105,12 +105,12 @@ Includes the 1.3.4 navigation crash fix, previous feature fixes and Japanese/Eng
 
 ## 配布物の確認 / Verify the download
 
-配布元は [Ertelun GitHub Releases](https://github.com/Ertelun/dlm-desktop/releases/tag/v1.3.24) です。コード署名なしのWindows x64 ZIPです。SHA-256は公開した配布物との一致を確認するための値です。
+配布元は [Ertelun GitHub Releases](https://github.com/Ertelun/dlm-desktop/releases/tag/v1.3.25) です。コード署名なしのWindows x64 ZIPです。SHA-256は公開した配布物との一致を確認するための値です。
 
-The canonical source is [Ertelun GitHub Releases](https://github.com/Ertelun/dlm-desktop/releases/tag/v1.3.24). The Windows x64 ZIP is unsigned. Its SHA-256 verifies identity with the published package.
+The canonical source is [Ertelun GitHub Releases](https://github.com/Ertelun/dlm-desktop/releases/tag/v1.3.25). The Windows x64 ZIP is unsigned. Its SHA-256 verifies identity with the published package.
 
 ```text
-5bd00fce7e587308960f4c688b7bdaa7172af970ae9bce5f767b0dcf507d48b9  DLM-Desktop-v1.3.24-r235-win-x64.zip
+94fdde60b467bfb8ae3f75eb24640484885da495d45cf7d699ea4c81431a51a2  DLM-Desktop-v1.3.25-r236-win-x64.zip
 ```
 
 検証の結果と配布物の識別情報は、Release添付の検証記録と [PROVENANCE.json](PROVENANCE.json) にあります。
@@ -145,6 +145,6 @@ Settings → Storage maintenance → Cache storage and cleanup shows file/byte t
 
 Deletion runs before viewers and browser profiles open, is deferred while another DLM or Downloader Host is running, uses no-follow pinned Windows handles, preserves files written after the request, and never follows reparse points. Only exact app-owned cache roots are permitted; the saved request cannot supply arbitrary paths. Unexpected or locked files are reported and preserved.
 
-Library works, retained download originals, cookies/sign-ins, LocalStorage, IndexedDB, installed browser components (including Widevine), stored official thumbnails, organization/reading state, import receipts and user backups are excluded. Retained downloads and stored thumbnails have separate explicit-confirmation actions. WebView2-backed disk-cache clearing requires the same stable Runtime158.0.4370.61 admission; the new startup cleanup also handles code/shader/offline caches and obsolete SDK files without resetting sign-ins. Deleted caches can be downloaded or rebuilt again when needed.
+Library works, retained download originals, cookies/sign-ins, LocalStorage, IndexedDB, installed browser components (including Widevine), stored official thumbnails, organization/reading state, import receipts and user backups are excluded. Retained downloads and stored thumbnails have separate explicit-confirmation actions. WebView2-backed disk-cache clearing requires the same stable Runtime159.0.4402.55 admission; the new startup cleanup also handles code/shader/offline caches and obsolete SDK files without resetting sign-ins. Deleted caches can be downloaded or rebuilt again when needed.
 
 作品・ログイン状態・ブラウザー実行部品・整理情報・閲覧位置・バックアップ・取り込み記録は対象外です。残存ダウンロードと保存サムネイルは個別操作で確認して削除します。削除したキャッシュは次回利用時に再生成・再取得される場合があります。
