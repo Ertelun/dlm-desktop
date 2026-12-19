@@ -2,17 +2,17 @@
   "schema": "dlm-desktop-public-stable-v13",
   "product": "DLM Desktop",
   "publisher": "Ertelun",
-  "version": "1.3.26",
-  "revision": "r237",
+  "version": "1.3.27",
+  "revision": "r238",
   "stage": "Stable",
-  "releaseTag": "v1.3.26",
+  "releaseTag": "v1.3.27",
   "canonicalRepository": "Ertelun/dlm-desktop",
-  "releaseUrl": "https://github.com/Ertelun/dlm-desktop/releases/tag/v1.3.26",
+  "releaseUrl": "https://github.com/Ertelun/dlm-desktop/releases/tag/v1.3.27",
   "platform": "win-x64",
   "package": {
-    "file": "DLM-Desktop-v1.3.26-r237-win-x64.zip",
-    "sha256": "860c047fba5064c67a6163cb1fbdf4dd4e4a52169a264c2988155bf622895ebf",
-    "size": 141358761,
+    "file": "DLM-Desktop-v1.3.27-r238-win-x64.zip",
+    "sha256": "e09d48a72fc9128a35ed8be1ce762f7d30b82546f5f26410640dcff3689404aa",
+    "size": 141358572,
     "sdk": "10.0.402",
     "mainBundledRuntime": "10.0.14",
     "bundledRuntime": "Main application 10.0.14; retained r218 Downloader Host 10.0.12",
@@ -23,35 +23,31 @@
       "app/"
     ],
     "embeddedBrowser": "restored-with-reviewed-stable-runtime-gate",
-    "minimumExternalWebView2Runtime": "159.0.4402.70"
+    "minimumExternalWebView2Runtime": "159.0.4402.72"
   },
   "source": {
-    "commit": "ce809f1489fcaf432debd09f428bf8a615f61cd4",
-    "baseCommit": "75a021b07b093df964aeff24305e6bfbf0158f52",
-    "localTag": "desktop-v1.3.26-r237",
-    "file": "DLM-Desktop-v1.3.26-r237-SOURCE.zip",
-    "sha256": "c1a1ad097cf521ff0a9fd086058d86d555fe3c9ec1fcb1ca96d5dc8a8aa1d85b",
-    "verifiedFiles": 4405,
+    "commit": "073f6aba80dcff7975973cd64d6b7dbca0f2b730",
+    "baseCommit": "ce809f1489fcaf432debd09f428bf8a615f61cd4",
+    "localTag": "desktop-v1.3.27-r238",
+    "file": "DLM-Desktop-v1.3.27-r238-SOURCE.zip",
+    "sha256": "7ca3435f266dfb0deb27e8d02094011ac31ea450da77bee2331c065102f9a921",
+    "verifiedFiles": 4406,
     "publication": "LOCAL ONLY"
   },
-  "verificationFile": "DLM-Desktop-v1.3.26-r237-VERIFICATION.json",
-  "scope": "Require reviewed stable WebView2 159.0.4402.70 for embedded browsing and cache operations; retain bundled dependencies and other features.",
+  "verificationFile": "DLM-Desktop-v1.3.27-r238-VERIFICATION.json",
+  "scope": "Require reviewed stable WebView2 159.0.4402.72 for embedded browsing and cache operations; retain bundled dependencies and other features.",
   "previousRelease": {
-    "tag": "v1.3.25",
-    "revision": "r236",
+    "tag": "v1.3.26",
+    "revision": "r237",
     "retained": true,
     "rollbackLimit": "Earlier versions allow older browser engines. Use the current release and reviewed official Runtime for embedded browsing."
   },
   "security": {
     "cves": [
-      "CVE-2026-153119",
-      "CVE-2026-153124",
-      "CVE-2026-153172",
-      "CVE-2026-153281",
-      "CVE-2026-153285"
+      "CVE-2026-155242"
     ],
-    "severity": "Upstream Critical; Microsoft Windows x64 Stable 159.0.4402.70 fix mapping and same-update WebView2 distribution",
-    "mitigation": "Reject external Stable Runtime versions below 159.0.4402.70 at discovery and on actual environment before controller creation. Library and Manual Intake remain available.",
+    "severity": "Upstream Critical; Microsoft Windows x64 Stable 159.0.4402.72 fix mapping and same-update WebView2 distribution",
+    "mitigation": "Reject external Stable Runtime versions below 159.0.4402.72 at discovery and on actual environment before controller creation. Library and Manual Intake remain available.",
     "sources": [
       "https://edgeupdates.microsoft.com/api/products?view=enterprise",
       "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnotes-security",
